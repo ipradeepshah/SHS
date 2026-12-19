@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import {
   CEO_NAME, CEO_TITLE, CEO_SHORT_TITLE, CEO_BIO, CEO_DESCRIPTION,
   CEO_SOCIALS, CEO_EMAIL, CEO_PERSONAL_SITE, CEO_ALTERNATE_NAMES,
@@ -11,23 +12,30 @@ import {
 
 // ── Page Metadata ──────────────────────────────────────────────
 export const metadata: Metadata = {
-  title      : `${CEO_NAME} — ${CEO_SHORT_TITLE}, ${STORE_NAME}`,
-  description: CEO_DESCRIPTION,
-  keywords   : [
-    CEO_NAME,
-    `${CEO_NAME} CEO`,
-    `${CEO_NAME} Birgunj`,
-    `${CEO_NAME} hardware`,
-    `${CEO_NAME} Siyaram`,
+  title: {
+    absolute: "Pradeep Shah - CEO - Siyaram Hardware & Suppliers | Siya Ram Hardware and Suppliers",
+  },
+  description: "Official CEO Profile of Pradeep Shah — Chief Executive Officer and Founder of Siyaram Hardware & Suppliers (Siya Ram Hardware and Suppliers) at Nagawa Chowk, Birgunj, Nepal. Computer Engineer, entrepreneur, and business leader.",
+  keywords: [
+    "Pradeep Shah",
+    "Pradeep Shah - CEO - Siya Ram Hardware and Suppliers",
+    "Siya Ram Hardware and Suppliers - CEO",
+    "Pradeep Shah CEO",
+    "Pradeep Shah Siya Ram Hardware",
+    "Pradeep Shah Siyaram Hardware",
+    "Siya Ram Hardware and Suppliers",
+    "Siyaram Hardware & Suppliers",
+    "Siya Ram Hardware and Suppliers - CEO",
+    "Pradeep Shah Birgunj",
     "Pradeep Shah Nepal",
     "Pradeep Shah Computer Engineer",
-    "Pradeep Shah Standard ERP",
     "ipradeepshah",
     "i_pradeepshah",
     "CEO Siyaram Hardware",
     "Founder hardware store Birgunj",
     "Kurukshetra University alumni Nepal",
     "hardware entrepreneur Nepal",
+    "Standard ERP Nepal",
   ],
   authors   : [{ name: CEO_NAME, url: CEO_PERSONAL_SITE }],
   alternates: { canonical: `${SITE_URL}/ceo` },
@@ -35,15 +43,15 @@ export const metadata: Metadata = {
   openGraph: {
     type       : "profile",
     url        : `${SITE_URL}/ceo`,
-    title      : `${CEO_NAME} | ${CEO_SHORT_TITLE} — ${STORE_NAME}`,
-    description: CEO_DESCRIPTION,
+    title      : "Pradeep Shah - CEO - Siya Ram Hardware and Suppliers | Siyaram Hardware & Suppliers",
+    description: "Official CEO Profile of Pradeep Shah — CEO & Founder of Siya Ram Hardware and Suppliers (Siyaram Hardware & Suppliers), Nagawa Chowk, Birgunj, Nepal.",
     firstName  : "Pradeep",
     lastName   : "Shah",
     images: [{
       url   : `${CEO_PERSONAL_SITE}/pradeep-shah.jpg`,
       width : 1200,
       height: 630,
-      alt   : `${CEO_NAME} — CEO of ${STORE_NAME}`,
+      alt   : `Pradeep Shah — CEO of Siya Ram Hardware and Suppliers`,
     }],
   },
 
@@ -51,8 +59,8 @@ export const metadata: Metadata = {
     card       : "summary_large_image",
     site       : "@i_pradeepshah",
     creator    : "@i_pradeepshah",
-    title      : `${CEO_NAME} | CEO, ${STORE_NAME}`,
-    description: CEO_DESCRIPTION,
+    title      : "Pradeep Shah - CEO - Siya Ram Hardware and Suppliers",
+    description: "Official profile of Pradeep Shah, CEO of Siya Ram Hardware and Suppliers (Siyaram Hardware & Suppliers), Birgunj, Nepal.",
     images     : [`${CEO_PERSONAL_SITE}/og-image.jpg`],
   },
 };
@@ -68,6 +76,15 @@ const personSchema = {
         { "@type": "ListItem", "position": 1, "name": "Home",             "item": SITE_URL },
         { "@type": "ListItem", "position": 2, "name": `${CEO_NAME} — CEO`, "item": `${SITE_URL}/ceo` },
       ],
+    },
+    
+    // ProfilePage Schema
+    {
+      "@type": "ProfilePage",
+      "@id": `${SITE_URL}/ceo#profile`,
+      "url": `${SITE_URL}/ceo`,
+      "mainEntity": { "@id": `${SITE_URL}/ceo#pradeep-shah` },
+      "name": `${CEO_NAME} | ${CEO_TITLE}`
     },
     // Person schema — key for Google Knowledge Panel. Kept identical to pradeepshah.com.np
     {
@@ -198,34 +215,36 @@ export default function CEOPage() {
         <div style={{ maxWidth: "960px", margin: "0 auto", display: "flex", alignItems: "center", gap: "40px", flexWrap: "wrap", position: "relative", zIndex: 1 }}>
 
           {/* Avatar */}
-          <div style={{ flexShrink: 0 }}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+          <div style={{ flexShrink: 0, position: "relative", width: "140px", height: "140px" }}>
+            <Image
               itemProp="image"
               src="/pradeep-shah.jpg"
-  alt="Pradeep Shah — CEO of Siyaram Hardware & Suppliers"
-  style={{
-    width: "140px",
-    height: "140px",
-    borderRadius: "50%",
-    objectFit: "cover",
-    objectPosition: "center top",
-    border: "4px solid rgba(255,255,255,0.2)",
-    boxShadow: "0 8px 32px rgba(0,0,0,0.3)",
-  }}
-/>
+              alt={`${CEO_NAME} — CEO of ${STORE_NAME}`}
+              fill
+              priority
+              sizes="140px"
+              style={{
+                borderRadius: "50%",
+                objectFit: "cover",
+                objectPosition: "center top",
+                border: "4px solid rgba(255,255,255,0.2)",
+                boxShadow: "0 8px 32px rgba(0,0,0,0.3)",
+              }}
+            />
           </div>
 
           {/* Info */}
           <div style={{ flex: 1, minWidth: "260px" }}>
-            <p itemProp="jobTitle" style={{ color: "#fb923c", fontSize: "13px", fontWeight: 600, letterSpacing: "0.1em", textTransform: "uppercase", margin: "0 0 8px" }}>
-              CEO · Founder · Computer Engineer
-            </p>
-            <h1 itemProp="name" style={{ fontSize: "clamp(32px, 5vw, 52px)", fontWeight: 800, color: "#fff", margin: "0 0 6px", lineHeight: 1.1 }}>
-              {CEO_NAME}
+            <div style={{ display: "inline-flex", alignItems: "center", gap: "6px", background: "rgba(234, 108, 0, 0.25)", border: "1px solid #ea6c00", padding: "4px 12px", borderRadius: "20px", marginBottom: "10px" }}>
+              <span style={{ color: "#ffedd5", fontSize: "12px", fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase" }}>
+                Executive Leadership
+              </span>
+            </div>
+            <h1 itemProp="name" style={{ fontSize: "clamp(28px, 4.5vw, 48px)", fontWeight: 800, color: "#fff", margin: "0 0 8px", lineHeight: 1.15 }}>
+              Pradeep Shah <span style={{ color: "#fb923c", fontWeight: 600, fontSize: "clamp(20px, 3vw, 32px)", display: "block", marginTop: "4px" }}>CEO — Siyaram Hardware &amp; Suppliers</span>
             </h1>
-            <p style={{ color: "#93c5fd", fontSize: "16px", margin: "0 0 20px" }} itemProp="worksFor" itemScope itemType="https://schema.org/Organization">
-              <span itemProp="name">{STORE_NAME}</span> · {STORE_ADDRESS}
+            <p style={{ color: "#93c5fd", fontSize: "15px", margin: "0 0 20px" }} itemProp="worksFor" itemScope itemType="https://schema.org/Organization">
+              <span itemProp="name">Siyaram Hardware &amp; Suppliers</span> (Siya Ram Hardware and Suppliers) · {STORE_ADDRESS}, Birgunj, Nepal
             </p>
 
             {/* Social links — verified profiles */}

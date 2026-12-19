@@ -8,14 +8,16 @@ import {
 
 export default function Footer() {
   const quickLinks = [
-    { label: "Plumbing",         href: "/?category=Plumbing" },
-    { label: "Pipes & Fittings", href: "/?category=Pipes+%26+Fittings" },
-    { label: "Valves & Taps",    href: "/?category=Valves+%26+Taps" },
-    { label: "Paint – Wood",     href: "/?category=Paint+-+Wood" },
-    { label: "Paint – Iron",     href: "/?category=Paint+-+Iron" },
-    { label: "Tools",            href: "/?category=Tools" },
-    { label: "General Hardware", href: "/?category=General+Hardware" },
-    { label: "About CEO",        href: "/ceo" },
+    { label: "Plumbing Supplies",         href: "/category/plumbing" },
+    { label: "Ceramic & Sanitaryware",    href: "/category/ceramic-sanitary" },
+    { label: "Pipes & Fittings (PVC)",   href: "/category/pipes-fittings" },
+    { label: "Valves & Taps",             href: "/category/valves-taps" },
+    { label: "Paint – Wood",              href: "/category/paint-wood" },
+    { label: "Paint – Iron",              href: "/category/paint-iron" },
+    { label: "Tools & Equipment",         href: "/category/tools" },
+    { label: "General Hardware",          href: "/category/general-hardware" },
+    { label: "Suppliers & Wholesale",     href: "/category/suppliers" },
+    { label: "CEO: Pradeep Shah",         href: "/ceo" },
   ];
 
   const socialLinks = [
@@ -26,14 +28,17 @@ export default function Footer() {
   ];
 
   return (
-    <footer style={{ background: "#0f2557", color: "#fff", marginTop: "48px" }}>
+    <footer style={{ background: "#002D5A", color: "#fff", marginTop: "48px" }}>
       <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "48px 24px 32px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "36px" }}>
 
         {/* Brand */}
         <div>
-          <h3 style={{ color: "#ea6c00", fontWeight: 800, fontSize: "18px", marginBottom: "10px" }}>
-            {STORE_NAME}
-          </h3>
+          <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "16px" }}>
+            <img src="/logo.png" alt="Siyaram Hardware Logo" style={{ height: "48px", width: "auto", objectFit: "contain" }} />
+            <h3 style={{ color: "#FF6B00", fontWeight: 800, fontSize: "18px", margin: 0 }}>
+              {STORE_NAME}
+            </h3>
+          </div>
           <p style={{ color: "#93c5fd", fontSize: "14px", lineHeight: 1.7, marginBottom: "16px" }}>
             Your trusted hardware partner for plumbing, paints, tools and all construction needs.
           </p>
@@ -99,15 +104,15 @@ export default function Footer() {
           </h4>
           <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
             <a href={`tel:${STORE_PHONE_RAW}`} style={{ display: "flex", alignItems: "flex-start", gap: "10px", color: "#93c5fd", textDecoration: "none", fontSize: "14px" }}>
-              <Phone size={15} style={{ marginTop: "2px", flexShrink: 0, color: "#ea6c00" }} />
+              <Phone size={15} style={{ marginTop: "2px", flexShrink: 0, color: "#FF6B00" }} />
               {STORE_PHONE}
             </a>
             <a href={STORE_SOCIALS.googleBusiness} target="_blank" rel="noopener noreferrer" style={{ display: "flex", alignItems: "flex-start", gap: "10px", color: "#93c5fd", textDecoration: "none", fontSize: "14px" }}>
-              <MapPin size={15} style={{ marginTop: "2px", flexShrink: 0, color: "#ea6c00" }} />
+              <MapPin size={15} style={{ marginTop: "2px", flexShrink: 0, color: "#FF6B00" }} />
               {STORE_ADDRESS}
             </a>
             <div style={{ display: "flex", alignItems: "flex-start", gap: "10px", color: "#93c5fd", fontSize: "14px" }}>
-              <Clock size={15} style={{ marginTop: "2px", flexShrink: 0, color: "#ea6c00" }} />
+              <Clock size={15} style={{ marginTop: "2px", flexShrink: 0, color: "#FF6B00" }} />
               {STORE_HOURS}
             </div>
           </div>
@@ -120,7 +125,7 @@ export default function Footer() {
         <p style={{ color: "#64748b", fontSize: "12px", margin: 0 }}>
           © {new Date().getFullYear()} {STORE_NAME}. All rights reserved.
         </p>
-        <Link href="/admin" style={{ color: "#475569", fontSize: "12px", textDecoration: "none" }}>
+        <Link href="/admin" style={{ color: "#bfdbfe", fontSize: "12px", textDecoration: "none" }}>
           Admin Portal
         </Link>
       </div>

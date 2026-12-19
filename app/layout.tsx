@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import {
-  STORE_NAME, SITE_URL, SITE_DESCRIPTION,
+  STORE_NAME, STORE_ALTERNATE_NAMES, SITE_URL, SITE_DESCRIPTION,
   SITE_KEYWORDS, STORE_ADDRESS, STORE_CITY, STORE_REGION,
   STORE_COUNTRY_CODE, STORE_PHONE_RAW,
   STORE_HOURS_SCHEMA, CEO_NAME, CEO_TITLE, CEO_DESCRIPTION,
@@ -11,6 +11,17 @@ import {
 
 // ── Global Metadata (Next.js SEO API) ──────────────────────────
 export const metadata: Metadata = {
+  icons: {
+    icon: "/favicon.png",
+    apple: "/favicon.png",
+  },
+  applicationName: STORE_NAME,
+  appleWebApp: {
+    title: STORE_NAME,
+    capable: true,
+    statusBarStyle: "default",
+  },
+  verification: { google: "PYA2d_AJfPtC-AafEyM7K9_LQiQYjLeYNb14FKg-jWU" },
   metadataBase: new URL(SITE_URL),
 
   title: {
@@ -57,8 +68,6 @@ export const metadata: Metadata = {
     },
   },
 
-  alternates: { canonical: SITE_URL },
-
   category: "hardware store",
 
   other: {
@@ -77,12 +86,13 @@ export const metadata: Metadata = {
 const organizationSchema = {
   "@context": "https://schema.org",
   "@graph": [
-    // WebSite schema with SearchAction (helps Google Sitelinks Search Box)
+    // WebSite schema for Google Site Names (Google Search Central compliant)
     {
       "@type": "WebSite",
       "@id" : `${SITE_URL}/#website`,
-      "url" : SITE_URL,
+      "url" : `${SITE_URL}/`,
       "name": STORE_NAME,
+      "alternateName": STORE_ALTERNATE_NAMES,
       "description": SITE_DESCRIPTION,
       "inLanguage": "en-US",
       "potentialAction": {
@@ -97,6 +107,7 @@ const organizationSchema = {
       "@id"      : `${SITE_URL}/#organization`,
       "name"     : STORE_NAME,
       "legalName": STORE_NAME,
+      "alternateName": STORE_ALTERNATE_NAMES,
       "url"      : SITE_URL,
       "logo"     : { "@type": "ImageObject", "url": `${SITE_URL}/logo.png`, "width": 512, "height": 512 },
       "image"    : `${SITE_URL}/og-image.jpg`,
