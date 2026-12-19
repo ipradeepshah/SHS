@@ -1,138 +1,5 @@
 [
   {
-    "id": "1",
-    "name": "CPVC Ball Valve 3/4 inch",
-    "description": "High quality CPVC ball valve suitable for hot and cold water supply systems. Corrosion resistant and durable.",
-    "price": 220,
-    "mrp": 300,
-    "category": "Valves & Taps",
-    "brand": "Marcos",
-    "unit": "Piece",
-    "stock": 30,
-    "image": "/uploads/1787830286788-c68qvus.jpg",
-    "tags": [
-      "valve",
-      "cpvc",
-      "plumbing"
-    ],
-    "createdAt": "2026-08-25T16:30:58.418Z",
-    "updatedAt": "2026-08-27T11:34:28.178Z"
-  },
-  {
-    "id": "3",
-    "name": "Asian Paints Wood Primer",
-    "description": "Ready-to-use wood primer for interior and exterior wooden surfaces. Prevents moisture and provides excellent adhesion.",
-    "price": 320,
-    "mrp": 390,
-    "category": "Paint - Wood",
-    "brand": "Asian Paints",
-    "unit": "Litre",
-    "stock": 45,
-    "image": "",
-    "tags": [
-      "paint",
-      "wood",
-      "primer"
-    ],
-    "createdAt": "2026-08-25T16:30:58.418Z",
-    "updatedAt": "2026-08-25T16:30:58.418Z"
-  },
-  {
-    "id": "4",
-    "name": "Rust-O-Leum Iron Paint Black",
-    "description": "Anti-rust iron paint in gloss black finish. Excellent rust protection for metal gates, grills, and furniture.",
-    "price": 450,
-    "mrp": 520,
-    "category": "Paint - Iron",
-    "brand": "Rust-O-Leum",
-    "unit": "Litre",
-    "stock": 30,
-    "image": "",
-    "tags": [
-      "paint",
-      "iron",
-      "anti-rust"
-    ],
-    "createdAt": "2026-08-25T16:30:58.418Z",
-    "updatedAt": "2026-08-25T16:30:58.418Z"
-  },
-  {
-    "id": "5",
-    "name": "Stainless Steel Nut Bolt Set M10",
-    "description": "Pack of 50 stainless steel nut bolt sets. M10 size, hex head. Corrosion resistant for outdoor use.",
-    "price": 120,
-    "mrp": 150,
-    "category": "Fasteners & Screws",
-    "brand": "Unbrella",
-    "unit": "Pack",
-    "stock": 200,
-    "image": "",
-    "tags": [
-      "bolt",
-      "nut",
-      "stainless steel"
-    ],
-    "createdAt": "2026-08-25T16:30:58.418Z",
-    "updatedAt": "2026-08-25T16:30:58.418Z"
-  },
-  {
-    "id": "6",
-    "name": "PVC Flexible Pipe 1/2 inch - 1 Metre",
-    "description": "Flexible PVC hose pipe for gardening and water connection. UV resistant and weatherproof.",
-    "price": 55,
-    "mrp": 70,
-    "category": "Pipes & Fittings",
-    "brand": "Generic",
-    "unit": "Metre",
-    "stock": 500,
-    "image": "",
-    "tags": [
-      "pipe",
-      "pvc",
-      "flexible"
-    ],
-    "createdAt": "2026-08-25T16:30:58.418Z",
-    "updatedAt": "2026-08-25T16:30:58.418Z"
-  },
-  {
-    "id": "7",
-    "name": "Bathroom Mixer Tap Chrome",
-    "description": "Single lever chrome finish mixer tap for washbasin. Easy to install, comes with flexible hose pipes.",
-    "price": 680,
-    "mrp": 850,
-    "category": "Valves & Taps",
-    "brand": "Jaquar",
-    "unit": "Piece",
-    "stock": 25,
-    "image": "",
-    "tags": [
-      "tap",
-      "mixer",
-      "bathroom"
-    ],
-    "createdAt": "2026-08-25T16:30:58.418Z",
-    "updatedAt": "2026-08-25T16:30:58.418Z"
-  },
-  {
-    "id": "8",
-    "name": "Combination Plier 8 inch",
-    "description": "Heavy duty combination plier with insulated handles. Ideal for gripping, bending and cutting wire.",
-    "price": 180,
-    "mrp": 220,
-    "category": "Tools",
-    "brand": "Stanley",
-    "unit": "Piece",
-    "stock": 60,
-    "image": "",
-    "tags": [
-      "plier",
-      "tool",
-      "hand tool"
-    ],
-    "createdAt": "2026-08-25T16:30:58.418Z",
-    "updatedAt": "2026-08-25T16:30:58.418Z"
-  },
-  {
     "name": "110 mm PVC pipe 4kg pressure Apex",
     "description": "High-quality Apex PVC pressure pipe with a 110 mm diameter and 4 KG pressure rating. Designed for reliable water supply and plumbing applications. Durable, corrosion-resistant, lightweight, and easy to install, making it suitable for residential, commercial, and agricultural use.\n\nKey Features:\n\n• Brand: Apex\n• Size: 110 mm (4 inch)\n• Pressure Rating: 4 KG\n• Material: High-quality PVC\n• Strong and durable\n• Corrosion and rust resistant\n• Smooth inner surface for efficient water flow\n• Suitable for water supply and plumbing applications",
     "price": 445,
@@ -148,5 +15,252 @@
     "id": "1787832866442",
     "createdAt": "2026-08-27T12:14:26.442Z",
     "updatedAt": "2026-08-27T12:14:26.442Z"
+  },
+  {
+    "name": "110 mm PVC pipe 4kg pressure Super Deluxe ring socket",
+    "description": "",
+    "price": 590,
+    "mrp": 650,
+    "category": "Plumbing",
+    "brand": "Apex",
+    "unit": "Piece",
+    "stock": 196,
+    "image": "/uploads/1797695342104-sjin49.jpeg",
+    "tags": [
+      "PVC Pipe",
+      "UPVC Pipe",
+      "Siyaram hardware"
+    ],
+    "id": "1797694482807",
+    "createdAt": "2026-12-19T15:34:42.807Z",
+    "updatedAt": "2026-12-19T15:49:04.345Z"
+  },
+  {
+    "name": "110 mm PVC pipe 6kg pressure Super Deluxe",
+    "description": "",
+    "price": 800,
+    "mrp": 950,
+    "category": "Plumbing",
+    "brand": "Apex",
+    "unit": "Piece",
+    "stock": 200,
+    "image": "/uploads/1797695361207-l9kqm8.jpeg",
+    "tags": [
+      "Pvc Pipe. Upvc pipe"
+    ],
+    "id": "1797694564839",
+    "createdAt": "2026-12-19T15:36:04.839Z",
+    "updatedAt": "2026-12-19T15:49:23.245Z"
+  },
+  {
+    "name": "75 mm PVC pipe 4kg pressure Apex",
+    "description": "",
+    "price": 320,
+    "mrp": 380,
+    "category": "Plumbing",
+    "brand": "Apex",
+    "unit": "Piece",
+    "stock": 200,
+    "image": "/uploads/1797695373621-dpztlu.jpeg",
+    "tags": [
+      "Pvc pipe",
+      "upvc pipe"
+    ],
+    "id": "1797694684166",
+    "createdAt": "2026-12-19T15:38:04.166Z",
+    "updatedAt": "2026-12-19T15:49:36.022Z"
+  },
+  {
+    "name": "75 mm PVC pipe 4kg pressure Super Deluxe",
+    "description": "",
+    "price": 350,
+    "mrp": 420,
+    "category": "Plumbing",
+    "brand": "Apex",
+    "unit": "Piece",
+    "stock": 200,
+    "image": "/uploads/1797695382808-qj3rlr.jpeg",
+    "tags": [
+      "pvc pipe",
+      "upvc pipe"
+    ],
+    "id": "1797694775732",
+    "createdAt": "2026-12-19T15:39:35.732Z",
+    "updatedAt": "2026-12-19T15:49:45.083Z"
+  },
+  {
+    "name": "75 mm PVC pipe 6kg pressure Super Deluxe",
+    "description": "",
+    "price": 450,
+    "mrp": 580,
+    "category": "Plumbing",
+    "brand": "Apex",
+    "unit": "Piece",
+    "stock": 197,
+    "image": "/uploads/1797695393633-ayyamu.jpeg",
+    "tags": [
+      "pvc pipe. upvc pipe"
+    ],
+    "id": "1797694847894",
+    "createdAt": "2026-12-19T15:40:47.894Z",
+    "updatedAt": "2026-12-19T15:49:59.369Z"
+  },
+  {
+    "name": "160 mm PVC pipe 4kg pressure Apex",
+    "description": "",
+    "price": 1045,
+    "mrp": 1118,
+    "category": "Plumbing",
+    "brand": "Apex",
+    "unit": "Piece",
+    "stock": 200,
+    "image": "/uploads/1797695407299-10nltb.jpeg",
+    "tags": [
+      "pvc pipe",
+      "upvc pipe"
+    ],
+    "id": "1797694932835",
+    "createdAt": "2026-12-19T15:42:12.835Z",
+    "updatedAt": "2026-12-19T15:50:10.050Z"
+  },
+  {
+    "name": "160 mm PVC pipe 4kg pressure Super deluxe",
+    "description": "",
+    "price": 1195,
+    "mrp": 1287,
+    "category": "Plumbing",
+    "brand": "Apex",
+    "unit": "Piece",
+    "stock": 200,
+    "image": "/uploads/1797695416623-70p8pc.jpeg",
+    "tags": [
+      "pvc pipe",
+      "upvc pipe"
+    ],
+    "id": "1797695009730",
+    "createdAt": "2026-12-19T15:43:29.730Z",
+    "updatedAt": "2026-12-19T15:50:19.289Z"
+  },
+  {
+    "name": "160 mm PVC pipe 6kg pressure Super Deluxe",
+    "description": "",
+    "price": 1425,
+    "mrp": 1558,
+    "category": "Plumbing",
+    "brand": "Apex",
+    "unit": "Piece",
+    "stock": 200,
+    "image": "/uploads/1797695426421-t4bqg9.jpeg",
+    "tags": [
+      "pvc pipe",
+      "upvc pipe"
+    ],
+    "id": "1797695076915",
+    "createdAt": "2026-12-19T15:44:36.916Z",
+    "updatedAt": "2026-12-19T15:50:28.468Z"
+  },
+  {
+    "name": "50 mm PVC pipe 4kg pressure Apex",
+    "description": "",
+    "price": 200,
+    "mrp": 260,
+    "category": "Plumbing",
+    "brand": "Apex",
+    "unit": "Piece",
+    "stock": 197,
+    "image": "/uploads/1797695438670-8ytg9o.jpeg",
+    "tags": [
+      "pvc pipe",
+      "upvc pipe"
+    ],
+    "id": "1797695126529",
+    "createdAt": "2026-12-19T15:45:26.529Z",
+    "updatedAt": "2026-12-19T15:50:41.134Z"
+  },
+  {
+    "name": "50 mm PVC pipe 4kg pressure super deluxe",
+    "description": "",
+    "price": 235,
+    "mrp": 297,
+    "category": "Plumbing",
+    "brand": "Apex",
+    "unit": "Piece",
+    "stock": 197,
+    "image": "/uploads/1797695449946-8s68qv.jpeg",
+    "tags": [
+      "pvc pipe"
+    ],
+    "id": "1797695188234",
+    "createdAt": "2026-12-19T15:46:28.234Z",
+    "updatedAt": "2026-12-19T15:50:52.192Z"
+  },
+  {
+    "name": "50 mm PVC pipe 4kg pressure Apex",
+    "description": "",
+    "price": 300,
+    "mrp": 379,
+    "category": "Plumbing",
+    "brand": "Apex",
+    "unit": "Piece",
+    "stock": 198,
+    "image": "/uploads/1797695459982-rtv2i.jpeg",
+    "tags": [
+      "pvc pipe"
+    ],
+    "id": "1797695273660",
+    "createdAt": "2026-12-19T15:47:53.660Z",
+    "updatedAt": "2026-12-19T15:51:02.659Z"
+  },
+  {
+    "name": "3/4 \" Garden Pipe 20 mtr",
+    "description": "",
+    "price": 1150,
+    "mrp": 1300,
+    "category": "Plumbing",
+    "brand": "Lotus",
+    "unit": "Piece",
+    "stock": 50,
+    "image": "/uploads/1797696272519-e2cm0r.jpeg",
+    "tags": [
+      "garden pipe"
+    ],
+    "id": "1797695634191",
+    "createdAt": "2026-12-19T15:53:54.191Z",
+    "updatedAt": "2026-12-19T16:04:36.164Z"
+  },
+  {
+    "name": "instant water gysor tap",
+    "description": "",
+    "price": 2500,
+    "mrp": 2800,
+    "category": "Plumbing",
+    "brand": "ZSW",
+    "unit": "Piece",
+    "stock": 50,
+    "image": "/uploads/1797695854613-u4f34q.jpeg",
+    "tags": [
+      "water gysor tap",
+      "instant heat tap"
+    ],
+    "id": "1797695967709",
+    "createdAt": "2026-12-19T15:59:27.709Z",
+    "updatedAt": "2026-12-19T15:59:27.709Z"
+  },
+  {
+    "name": "kitchen sink 18 x 24",
+    "description": "",
+    "price": 2300,
+    "mrp": 2500,
+    "category": "Plumbing",
+    "brand": "tiger",
+    "unit": "Piece",
+    "stock": 12,
+    "image": "/uploads/1797696286385-u08sk.jpeg",
+    "tags": [
+      "kitchen sink"
+    ],
+    "id": "1797696337908",
+    "createdAt": "2026-12-19T16:05:37.908Z",
+    "updatedAt": "2026-12-19T16:05:37.908Z"
   }
 ]
