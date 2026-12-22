@@ -5,27 +5,28 @@ import {
   CEO_NAME, CEO_TITLE, CEO_SHORT_TITLE, CEO_BIO, CEO_DESCRIPTION,
   CEO_SOCIALS, CEO_EMAIL, CEO_PERSONAL_SITE, CEO_ALTERNATE_NAMES,
   CEO_EDUCATION, STANDARD_ERP,
-  STORE_NAME, STORE_ADDRESS, STORE_CITY, STORE_REGION,
+  STORE_NAME, STORE_ALTERNATE_NAMES, STORE_ADDRESS, STORE_CITY, STORE_REGION,
   STORE_PHONE, STORE_PHONE_RAW, STORE_COUNTRY_CODE,
+  GEO_LAT, GEO_LNG,
   SITE_URL, whatsappLink,
 } from "@/lib/constants";
 
 // ── Page Metadata ──────────────────────────────────────────────
 export const metadata: Metadata = {
   title: {
-    absolute: "Pradeep Shah - CEO - Siyaram Hardware & Suppliers | Siya Ram Hardware and Suppliers",
+    absolute: "Pradeep Shah - CEO - Siyaram Hardware",
   },
-  description: "Official CEO Profile of Pradeep Shah — Chief Executive Officer and Founder of Siyaram Hardware & Suppliers (Siya Ram Hardware and Suppliers) at Nagawa Chowk, Birgunj, Nepal. Computer Engineer, entrepreneur, and business leader.",
+  description: "Official CEO Profile of Pradeep Shah — Chief Executive Officer and Founder of Siyaram Hardware at Nagawa Chowk, Birgunj, Nepal. Computer Engineer, entrepreneur, and business leader.",
   keywords: [
     "Pradeep Shah",
-    "Pradeep Shah - CEO - Siya Ram Hardware and Suppliers",
-    "Siya Ram Hardware and Suppliers - CEO",
+    "Pradeep Shah - CEO - Siyaram Hardware",
+    "Siyaram Hardware - CEO",
     "Pradeep Shah CEO",
     "Pradeep Shah Siya Ram Hardware",
     "Pradeep Shah Siyaram Hardware",
-    "Siya Ram Hardware and Suppliers",
-    "Siyaram Hardware & Suppliers",
-    "Siya Ram Hardware and Suppliers - CEO",
+    "Siyaram Hardware",
+    "Siya Ram Hardware",
+    "Pradeep Shah - CEO - Siya Ram Hardware",
     "Pradeep Shah Birgunj",
     "Pradeep Shah Nepal",
     "Pradeep Shah Computer Engineer",
@@ -43,15 +44,16 @@ export const metadata: Metadata = {
   openGraph: {
     type       : "profile",
     url        : `${SITE_URL}/ceo`,
-    title      : "Pradeep Shah - CEO - Siya Ram Hardware and Suppliers | Siyaram Hardware & Suppliers",
-    description: "Official CEO Profile of Pradeep Shah — CEO & Founder of Siya Ram Hardware and Suppliers (Siyaram Hardware & Suppliers), Nagawa Chowk, Birgunj, Nepal.",
+    siteName   : STORE_NAME,
+    title      : "Pradeep Shah - CEO - Siyaram Hardware",
+    description: "Official CEO Profile of Pradeep Shah — CEO & Founder of Siyaram Hardware, Nagawa Chowk, Birgunj, Nepal.",
     firstName  : "Pradeep",
     lastName   : "Shah",
     images: [{
       url   : `${CEO_PERSONAL_SITE}/pradeep-shah.jpg`,
       width : 1200,
       height: 630,
-      alt   : `Pradeep Shah — CEO of Siya Ram Hardware and Suppliers`,
+      alt   : `Pradeep Shah — CEO of Siyaram Hardware`,
     }],
   },
 
@@ -59,8 +61,8 @@ export const metadata: Metadata = {
     card       : "summary_large_image",
     site       : "@i_pradeepshah",
     creator    : "@i_pradeepshah",
-    title      : "Pradeep Shah - CEO - Siya Ram Hardware and Suppliers",
-    description: "Official profile of Pradeep Shah, CEO of Siya Ram Hardware and Suppliers (Siyaram Hardware & Suppliers), Birgunj, Nepal.",
+    title      : "Pradeep Shah - CEO - Siyaram Hardware",
+    description: "Official profile of Pradeep Shah, CEO of Siyaram Hardware, Birgunj, Nepal.",
     images     : [`${CEO_PERSONAL_SITE}/og-image.jpg`],
   },
 };
@@ -106,16 +108,23 @@ const personSchema = {
         "description": `${CEO_NAME} — ${CEO_TITLE}`,
       },
       "worksFor": {
-        "@type"  : "Organization",
-        "@id"    : `${SITE_URL}/#organization`,
-        "name"   : STORE_NAME,
-        "url"    : SITE_URL,
+        "@type"        : ["HardwareStore", "Organization"],
+        "@id"          : `${SITE_URL}/#organization`,
+        "name"         : STORE_NAME,
+        "legalName"    : STORE_NAME,
+        "alternateName": STORE_ALTERNATE_NAMES,
+        "url"          : SITE_URL,
         "address": {
           "@type"          : "PostalAddress",
           "streetAddress"  : "Nagawa Chowk",
           "addressLocality": STORE_CITY,
           "addressRegion"  : STORE_REGION,
           "addressCountry" : STORE_COUNTRY_CODE,
+        },
+        "geo": {
+          "@type"    : "GeoCoordinates",
+          "latitude" : GEO_LAT,
+          "longitude": GEO_LNG,
         },
       },
       "alumniOf": {
@@ -176,7 +185,7 @@ const S = {
 export default function CEOPage() {
   const expertise = [
     { icon: "💻", title: "Computer Engineering",  desc: "B. Tech in Computer Science & Engineering from Kurukshetra University — systems architecture, software development, and database design." },
-    { icon: "🏢", title: "CEO Leadership",        desc: "Executive leadership at Siyaram Hardware & Suppliers — strategy, operations, team management, and business modernization in Birgunj." },
+    { icon: "🏢", title: "CEO Leadership",        desc: "Executive leadership at Siyaram Hardware — strategy, operations, team management, and business modernization in Birgunj." },
     { icon: "📊", title: "ERP & Business Systems",desc: "Founder-level expertise designing Standard ERP — an integrated business management platform for SMEs in Nepal." },
     { icon: "🔧", title: "Hardware & Plumbing",   desc: "Deep expertise in plumbing supplies, pipes, fittings, valves, taps, paints and general hardware." },
     { icon: "🔗", title: "Supply Chain",          desc: "Procurement, vendor management, logistics and distribution of construction materials and hardware in Nepal." },
@@ -241,10 +250,10 @@ export default function CEOPage() {
               </span>
             </div>
             <h1 itemProp="name" style={{ fontSize: "clamp(28px, 4.5vw, 48px)", fontWeight: 800, color: "#fff", margin: "0 0 8px", lineHeight: 1.15 }}>
-              Pradeep Shah <span style={{ color: "#fb923c", fontWeight: 600, fontSize: "clamp(20px, 3vw, 32px)", display: "block", marginTop: "4px" }}>CEO — Siyaram Hardware &amp; Suppliers</span>
+              Pradeep Shah <span style={{ color: "#fb923c", fontWeight: 600, fontSize: "clamp(20px, 3vw, 32px)", display: "block", marginTop: "4px" }}>CEO — Siyaram Hardware</span>
             </h1>
             <p style={{ color: "#93c5fd", fontSize: "15px", margin: "0 0 20px" }} itemProp="worksFor" itemScope itemType="https://schema.org/Organization">
-              <span itemProp="name">Siyaram Hardware &amp; Suppliers</span> (Siya Ram Hardware and Suppliers) · {STORE_ADDRESS}, Birgunj, Nepal
+              <span itemProp="name">Siyaram Hardware</span> · {STORE_ADDRESS}, Birgunj, Nepal
             </p>
 
             {/* Social links — verified profiles */}
@@ -427,7 +436,7 @@ export default function CEOPage() {
               ))}
             </div>
             <p style={{ color: "#bfdbfe", fontSize: "14px", lineHeight: 1.8, margin: "0 0 20px" }}>
-              Siyaram Hardware &amp; Suppliers is a full-service hardware retail store at Nagawa Chowk, Birgunj, Nepal,
+              Siyaram Hardware is a full-service hardware retail store at Nagawa Chowk, Birgunj, Nepal,
               specialising in plumbing supplies, UPVC/CPVC pipes and fittings, ball valves, taps, mixer fittings,
               wood primers and paints, anti-rust iron paints, hand tools, fasteners, screws, and general hardware.
             </p>

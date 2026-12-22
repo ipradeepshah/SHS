@@ -1,4 +1,4 @@
-# Siyaram Hardware & Suppliers — Website
+# Siyaram Hardware — Website
 
 ## ✅ Correct Setup (follow exactly)
 

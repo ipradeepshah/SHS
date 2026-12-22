@@ -6,7 +6,7 @@ import {
   slugToCategory,
 } from "@/lib/server-data";
 import { CATEGORY_DETAILS } from "@/lib/types";
-import { SITE_URL, STORE_PHONE, STORE_PHONE_RAW, whatsappLink } from "@/lib/constants";
+import { SITE_URL, STORE_NAME, STORE_PHONE, STORE_PHONE_RAW, whatsappLink } from "@/lib/constants";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Package, MessageCircle, Phone } from "lucide-react";
@@ -23,10 +23,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   );
 
   const categoryName = info ? info.name : rawCategory;
-  const title = `${categoryName} Supplies in Birgunj, Nepal | Siya Ram Hardware and Suppliers`;
+  const title = `${categoryName} Supplies in Birgunj, Nepal | Siyaram Hardware`;
   const description = info
     ? info.description
-    : `Explore genuine ${categoryName} at fairprice rates in Birgunj, Nepal from Siya Ram Hardware and Suppliers (Siyaram Hardware & Suppliers), Nagawa Chowk. Call: ${STORE_PHONE}.`;
+    : `Explore genuine ${categoryName} at fairprice rates in Birgunj, Nepal from Siyaram Hardware, Nagawa Chowk. Call: ${STORE_PHONE}.`;
   const canonicalUrl = `${SITE_URL}/category/${p.slug.toLowerCase()}`;
 
   return {
@@ -39,8 +39,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `${categoryName} Birgunj`,
       `${categoryName} Nepal`,
       `${categoryName} wholesale Birgunj`,
-      "Siya Ram Hardware and Suppliers",
-      "Siyaram Hardware & Suppliers",
+      "Siyaram Hardware",
+      "Siya Ram Hardware",
       "hardware shop near me",
       "plumber near me",
       "sanitary shop near me",
@@ -55,13 +55,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title,
       description,
       url: canonicalUrl,
+      siteName: STORE_NAME,
       type: "website",
       images: [
         {
           url: `${SITE_URL}/og-image.jpg`,
           width: 1200,
           height: 630,
-          alt: `${categoryName} - Siyaram Hardware & Suppliers`,
+          alt: `${categoryName} - Siyaram Hardware`,
         },
       ],
     },
@@ -95,9 +96,21 @@ export default async function CategoryPage({ params }: Props) {
   const collectionSchema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: `${categoryName} Supplies - Siyaram Hardware & Suppliers`,
+    name: `${categoryName} Supplies - ${STORE_NAME}`,
     description: info?.description || `Wholesale & retail ${categoryName} supplies in Birgunj, Nepal.`,
     url: canonicalUrl,
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      name: STORE_NAME,
+      url: `${SITE_URL}/`,
+    },
+    provider: {
+      "@type": "HardwareStore",
+      "@id": `${SITE_URL}/#organization`,
+      name: STORE_NAME,
+      url: SITE_URL,
+    },
     mainEntity: {
       "@type": "ItemList",
       itemListElement: products.map((prod, index) => ({

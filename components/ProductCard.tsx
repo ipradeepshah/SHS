@@ -28,7 +28,7 @@ export default function ProductCard({ product, onAddToCart }: ProductCardProps) 
           {product.image ? (
             <img
               src={product.image}
-              alt={`${product.name} - Siyaram Hardware & Suppliers Birgunj`}
+              alt={`${product.name} - Siyaram Hardware Birgunj`}
               loading="lazy"
               className="w-full h-full object-contain p-2.5 sm:p-3 group-hover:scale-105 transition-transform duration-300"
             />

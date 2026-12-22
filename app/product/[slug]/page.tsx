@@ -24,13 +24,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const product = getProductBySlug(p.slug);
   if (!product) {
     return {
-      title: "Product Not Found | Siyaram Hardware & Suppliers",
+      title: "Product Not Found | Siyaram Hardware",
       robots: { index: false, follow: false },
     };
   }
 
-  const title = `${product.name} - Siya Ram Hardware and Suppliers | Birgunj, Nepal`;
-  const description = `Buy ${product.name} (Brand: ${product.brand || "Apex"}) at best fairprice wholesale & retail rate in Birgunj, Nepal. Genuine ${product.category} from Siya Ram Hardware and Suppliers (Siyaram Hardware & Suppliers), Nagawa Chowk. In stock: NPR ${product.price}. Call/WhatsApp: +977-9815256619.`;
+  const title = `${product.name} - Siyaram Hardware | Birgunj, Nepal`;
+  const description = `Buy ${product.name} (Brand: ${product.brand || "Apex"}) at best fairprice wholesale & retail rate in Birgunj, Nepal. Genuine ${product.category} from Siyaram Hardware, Nagawa Chowk. In stock: NPR ${product.price}. Call/WhatsApp: +977-9815256619.`;
   const canonicalUrl = `${SITE_URL}/product/${generateSlug(product)}`;
   const imageUrl = product.image
     ? product.image.startsWith("http")
@@ -51,8 +51,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `${product.name} Siyaram Hardware`,
       `${product.brand} ${product.name}`,
       product.category,
-      "Siya Ram Hardware and Suppliers",
-      "Siyaram Hardware & Suppliers",
+      "Siyaram Hardware",
+      "Siya Ram Hardware",
       "hardware shop near me",
       "plumber near me",
       "hose pipe fittings near me",
@@ -67,13 +67,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title,
       description,
       url: canonicalUrl,
+      siteName: STORE_NAME,
       type: "website",
       images: [
         {
           url: imageUrl,
           width: 800,
           height: 800,
-          alt: `${product.name} - Siyaram Hardware & Suppliers`,
+          alt: `${product.name} - Siyaram Hardware`,
         },
       ],
     },
@@ -142,6 +143,7 @@ export default async function ProductPage({ params }: Props) {
           : "https://schema.org/OutOfStock",
       seller: {
         "@type": "Organization",
+        "@id": `${SITE_URL}/#organization`,
         name: STORE_NAME,
         url: SITE_URL,
       },
@@ -281,7 +283,7 @@ export default async function ProductPage({ params }: Props) {
             {product.image ? (
               <img
                 src={product.image}
-                alt={`${product.name} - Siyaram Hardware & Suppliers Birgunj`}
+                alt={`${product.name} - Siyaram Hardware Birgunj`}
                 style={{
                   maxWidth: "100%",
                   maxHeight: "380px",
@@ -352,7 +354,7 @@ export default async function ProductPage({ params }: Props) {
               </div>
               <span style={{ color: "#cbd5e1" }}>•</span>
               <span style={{ fontSize: "13px", color: "#0284c7", fontWeight: 600 }}>
-                Supplier: Siya Ram Hardware and Suppliers
+                Supplier: Siyaram Hardware
               </span>
             </div>
 
@@ -601,7 +603,7 @@ export default async function ProductPage({ params }: Props) {
               Need Bulk Supply or Wholesale Price?
             </span>
             <h3 style={{ fontSize: "20px", fontWeight: 800, margin: "6px 0 8px" }}>
-              Siya Ram Hardware and Suppliers
+              Siyaram Hardware
             </h3>
             <p style={{ color: "#93c5fd", fontSize: "14px", margin: 0 }}>
               Supplying contractors, plumbers, and builders with genuine construction materials across Birgunj & Madhesh Province.

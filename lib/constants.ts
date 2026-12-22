@@ -4,18 +4,12 @@
 // ═══════════════════════════════════════════════════════════
 
 // ── Store Info ──────────────────────────────────────────────
-export const STORE_NAME       = "Siyaram Hardware & Suppliers";
+export const STORE_NAME       = "Siyaram Hardware";
 export const STORE_ALTERNATE_NAMES = [
-  "Siyaram Hardware & Suppliers",
-  "Siya Ram Hardware and Suppliers",
-  "Siyaram Hardware and Suppliers",
-  "Siya Ram Hardware & Suppliers",
   "Siyaram Hardware",
   "Siya Ram Hardware",
   "Siyaram Hardware Birgunj",
   "Siya Ram Hardware Birgunj",
-  "Siyaram Hardware and Suppliers Birgunj",
-  "SHS",
 ];
 export const STORE_TAGLINE    = "Your Trusted Hardware & Sanitary Partner in Birgunj";
 export const STORE_ADDRESS    = "Nagawa Chowk, Birgunj";
@@ -46,10 +40,12 @@ export const CEO_ALTERNATE_NAMES = [
   "ipradeepshah",
   "i_pradeepshah",
   "Pradeep Shah Birgunj",
+  "Pradeep Shah Siyaram Hardware",
   "Pradeep Shah Siya Ram Hardware",
   "Pradeep Shah Siyaram",
+  "Siyaram Hardware CEO",
 ];
-export const CEO_TITLE        = "CEO & Founder, Siyaram Hardware & Suppliers";
+export const CEO_TITLE        = "CEO & Founder, Siyaram Hardware";
 export const CEO_SHORT_TITLE  = "CEO & Founder";
 export const CEO_EMAIL        = "ipradeepshah@gmail.com";
 export const CEO_PERSONAL_SITE = "https://www.pradeepshah.com.np";
@@ -71,9 +67,9 @@ export const STANDARD_ERP = {
 };
 
 // Bio aligned with pradeepshah.com.np meta description for consistency
-export const CEO_BIO = "Pradeep Shah is a Computer Engineer (B. Tech, Computer Science & Engineering, Kurukshetra University, India) and the CEO & Founder of Siya Ram Hardware and Suppliers (Siyaram Hardware & Suppliers), a growing hardware and construction-materials business at Nagawa Chowk, Birgunj, Nepal, serving contractors, builders, and local businesses with plumbing supplies, pipes, valves, paints, tools, and general hardware. He is also the Founder of Standard ERP, a business management software platform in development for small and medium enterprises in Nepal.";
+export const CEO_BIO = "Pradeep Shah is a Computer Engineer (B. Tech, Computer Science & Engineering, Kurukshetra University, India) and the CEO & Founder of Siyaram Hardware, a growing hardware and construction-materials business at Nagawa Chowk, Birgunj, Nepal, serving contractors, builders, and local businesses with plumbing supplies, pipes, valves, paints, tools, and general hardware. He is also the Founder of Standard ERP, a business management software platform in development for small and medium enterprises in Nepal.";
 
-export const CEO_DESCRIPTION = "Pradeep Shah is a Computer Engineer from Kurukshetra University, CEO of Siya Ram Hardware and Suppliers (Siyaram Hardware & Suppliers) in Birgunj, Nepal, and Founder of Standard ERP — building next-generation business management software for SMEs.";
+export const CEO_DESCRIPTION = "Pradeep Shah is a Computer Engineer from Kurukshetra University, CEO of Siyaram Hardware in Birgunj, Nepal, and Founder of Standard ERP — building next-generation business management software for SMEs.";
 
 // ── CEO Social Profiles (verified from pradeepshah.com.np) ────
 export const CEO_SOCIALS = {
@@ -96,16 +92,16 @@ export const STORE_SOCIALS = {
 
 // ── Website / SEO ────────────────────────────────────────────
 export const SITE_URL         = "https://www.siyaramhardware.com.np";
-export const SITE_DESCRIPTION = "Siya Ram Hardware and Suppliers (Siyaram Hardware & Suppliers) at Nagawa Chowk, Birgunj, Nepal — your trusted local hardware shop & supplier for fairprice plumbing, PVC pipes, sanitaryware, hose pipe fittings, paints, tools, and general hardware. Open today 8am – 8pm. Founded by Pradeep Shah, Computer Engineer and CEO.";
-export const CEO_PAGE_TITLE  = "Pradeep Shah - CEO - Siya Ram Hardware and Suppliers | Siyaram Hardware & Suppliers";
+export const SITE_DESCRIPTION = "Siyaram Hardware at Nagawa Chowk, Birgunj, Nepal — your trusted local hardware shop for fairprice plumbing, PVC pipes, sanitaryware, hose pipe fittings, paints, tools, and general hardware. Open today 8am – 8pm. Founded by Pradeep Shah, Computer Engineer and CEO.";
+export const CEO_PAGE_TITLE  = "Pradeep Shah - CEO - Siyaram Hardware";
 
 // Core Search Console & Customer Intent Queries
 export const SITE_KEYWORDS    = [
   // Google Search Console Verified Top Queries (from performance report)
   "siyaram",
   "siya ram",
+  "siyaram hardware",
   "siya ram hardware",
-  "siya ram hardware and suppliers",
   "plumber near me",
   "hardware shop near me",
   "hardware",
@@ -113,15 +109,14 @@ export const SITE_KEYWORDS    = [
   "hose pipe fittings near me",
   "its open today",
   "sanitary shop near me",
-  "suppliers",
   "fairprice",
   // Brand variations
   "Siyaram Hardware Birgunj",
   "Siya Ram Hardware Birgunj",
-  "Siyaram Hardware & Suppliers",
-  "Siya Ram Hardware and Suppliers - CEO",
-  "Pradeep Shah - CEO - Siya Ram Hardware and Suppliers",
-  "Pradeep Shah - CEO - Siyaram Hardware & Suppliers",
+  "Siyaram Hardware",
+  "Siyaram Hardware - CEO",
+  "Pradeep Shah - CEO - Siyaram Hardware",
+  "Pradeep Shah - CEO - Siya Ram Hardware",
   "Pradeep Shah CEO",
   "Pradeep Shah Birgunj",
   "Pradeep Shah Nepal",

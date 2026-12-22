@@ -32,7 +32,7 @@ export default function HeroBanner({ onShopPlumbing, onShopPaints }: HeroBannerP
             fontSize: "clamp(24px, 5vw, 42px)", fontWeight: 800, color: "#fff",
             lineHeight: 1.15, marginBottom: "14px",
           }}>
-            Siyaram Hardware <span style={{ color: "#ea6c00" }}>&amp; Suppliers</span>
+            Siyaram <span style={{ color: "#ea6c00" }}>Hardware</span>
           </h1>
           <p style={{ color: "#bfdbfe", fontSize: "16px", lineHeight: 1.7, marginBottom: "28px", maxWidth: "520px" }}>
             Plumbing essentials, pipes, valves, paints for wood &amp; iron —
@@ -84,7 +84,7 @@ function StoreIllustration() {
         {/* Roof / sign band */}
         <rect x="14" y="40" width="252" height="28" rx="4" fill="#0f2557" />
         <text x="140" y="59" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="13" fontWeight="700" fill="#fff">
-          SIYARAM HARDWARE &amp; SUPPLIERS
+          SIYARAM HARDWARE
         </text>
         {/* Awning stripes */}
         {[0, 1, 2, 3, 4, 5, 6].map((i) => (

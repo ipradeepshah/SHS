@@ -39,7 +39,7 @@ export default function CartPage() {
   const buildWhatsAppMessage = () => {
     const lines = cart.map((i) => `• ${i.product.name} x${i.quantity} = ₹${(i.product.price * i.quantity).toLocaleString("en-IN")}`);
     return [
-      `Hello Siyaram Hardware & Suppliers! 🛒`,
+      `Hello Siyaram Hardware! 🛒`,
       ``,
       `*New Order Request*`,
       ``,
