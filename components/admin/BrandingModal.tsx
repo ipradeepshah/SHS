@@ -38,10 +38,17 @@ export default function BrandingModal({ isOpen, onClose, onUpdated }: BrandingMo
   useEffect(() => {
     if (!isOpen) return;
     let active = true;
-    fetch("/api/branding")
-      .then((res) => (res.ok ? res.json() : null))
+    fetch("/api/branding", { credentials: "include" })
+      .then((res) => {
+        if (!active) return null;
+        if (res.status === 401) {
+          setError("Your admin session is missing or expired. Please click Logout, log in again, and retry.");
+          return null;
+        }
+        return res.ok ? res.json() : null;
+      })
       .then((data) => {
-        if (!active) return;
+        if (!active || !data) return;
         setError("");
         setSuccess("");
         if (data?.logo) setLogoMeta(data.logo);
@@ -77,11 +84,16 @@ export default function BrandingModal({ isOpen, onClose, onUpdated }: BrandingMo
     try {
       const res = await fetch("/api/branding", {
         method: "POST",
+        credentials: "include",
         body: formData,
       });
       const data = await res.json();
       if (!res.ok) {
-        setError(data?.error || "Upload failed. Please try again.");
+        if (res.status === 401) {
+          setError("Your admin session is missing or expired. Please click Logout, log in again, and retry.");
+        } else {
+          setError(data?.error || "Upload failed. Please try again.");
+        }
         return;
       }
 
