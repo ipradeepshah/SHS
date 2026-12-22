@@ -10,6 +10,7 @@ import ProductTable      from "@/components/admin/ProductTable";
 import ProductGridView   from "@/components/admin/ProductGrid";
 import ProductFormModal, { EMPTY_FORM, ProductForm } from "@/components/admin/ProductFormModal";
 import DeleteConfirmModal from "@/components/admin/DeleteConfirmModal";
+import BrandingModal      from "@/components/admin/BrandingModal";
 import Toast             from "@/components/Toast";
 
 // ── Data / Types ──
@@ -37,7 +38,10 @@ export default function AdminPage() {
   const [formError, setFormError]   = useState("");
 
   /* ── Delete confirm ── */
-  const [deleteId, setDeleteId]     = useState<string | null>(null);
+  const [deleteId, setDeleteId]         = useState<string | null>(null);
+
+  /* ── Branding modal ── */
+  const [showBranding, setShowBranding] = useState(false);
 
   // Check auth on mount
   useEffect(() => {
@@ -176,7 +180,7 @@ export default function AdminPage() {
     <div style={{ minHeight: "100vh", background: "#f9fafb" }}>
 
       {/* ── Admin Header ── */}
-      <AdminHeader onLogout={handleLogout} />
+      <AdminHeader onLogout={handleLogout} onOpenBranding={() => setShowBranding(true)} />
 
       <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "28px 16px" }}>
 
@@ -255,6 +259,13 @@ export default function AdminPage() {
         productId={deleteId}
         onConfirm={handleDelete}
         onCancel={() => setDeleteId(null)}
+      />
+
+      {/* ── Branding (Logo & Favicon) ── */}
+      <BrandingModal
+        isOpen={showBranding}
+        onClose={() => setShowBranding(false)}
+        onUpdated={(msg) => setToast(msg)}
       />
 
       {toast && <Toast message={toast} onClose={() => setToast("")} />}
